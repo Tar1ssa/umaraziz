@@ -63,7 +63,7 @@ Coming soon!
 ## 📫 Let's Connect
 
 <p align="center">
-  <a href="https://wa.me/6285173479199">
+  <a href="https://wa.me/62851734791990">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
   <a href="https://linkedin.com/in/umar-azz">
